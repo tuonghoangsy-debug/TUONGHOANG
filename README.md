@@ -50,7 +50,11 @@ go run . -mode hybrid
 
 ## Results
 
-`results/` holds the raw outputs of the runs reported in the manuscript.
+`results/` holds the raw outputs of the runs reported in the manuscript:
+
+- `hsvm_hp_core_ultra5_125u_30reps.txt`: HSVM benchmark, Intel Core Ultra 5 125U laptop, Windows 11, 30 repetitions (primary host).
+- `hsvm_cloud_vm_30reps.txt`: HSVM benchmark, KVM cloud VM (Intel Xeon @ 2.10 GHz, family 6 model 207), 30 repetitions.
+- `txdecode_output.txt`: byte breakdown of the reconstructed transactions.
 
 ## License
 

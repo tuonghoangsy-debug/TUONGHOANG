@@ -1,0 +1,35 @@
+HSVM micro-benchmark, HP ProBook 460, Intel(R) Core(TM) Ultra 5 125U (12 cores / 14 threads; 2P+8E+2LP-E), base 1300 MHz
+Windows 11 Home Single Language 10.0.26300, 32 GB RAM, AC power (PowerOnline=True), OEM default power scheme fb5220ff-7e1a-47aa-9a42-50ffbf45c673
+Processor boost mode: not exposed by powercfg (PERFBOOSTMODE 'setting does not exist'); Turbo left at default (enabled), not changed
+go1.27.4 windows/amd64, GOTOOLCHAIN=local, go.mod go 1.24.7, circl v1.6.1; runtime.GOMAXPROCS(1), no core pinning; REPS=30
+RUN START 2026-11-28T20:57:23+07:00, RUN END 2026-11-28T21:00:37+07:00
+rep0 tx(3 hybrid)=475.5 us  mldsa65.Verify=28.9 us  ecdsaP256.Verify=62.2 us unpack=46.5 us
+rep1 tx(3 hybrid)=452.6 us  mldsa65.Verify=29.2 us  ecdsaP256.Verify=60.6 us unpack=47.3 us
+rep2 tx(3 hybrid)=453.8 us  mldsa65.Verify=32.1 us  ecdsaP256.Verify=58.6 us unpack=47.0 us
+rep3 tx(3 hybrid)=450.5 us  mldsa65.Verify=28.6 us  ecdsaP256.Verify=58.7 us unpack=46.4 us
+rep4 tx(3 hybrid)=454.2 us  mldsa65.Verify=28.9 us  ecdsaP256.Verify=59.3 us unpack=46.5 us
+rep5 tx(3 hybrid)=457.9 us  mldsa65.Verify=29.2 us  ecdsaP256.Verify=63.7 us unpack=46.5 us
+rep6 tx(3 hybrid)=452.7 us  mldsa65.Verify=29.7 us  ecdsaP256.Verify=62.3 us unpack=46.5 us
+rep7 tx(3 hybrid)=475.1 us  mldsa65.Verify=28.7 us  ecdsaP256.Verify=59.9 us unpack=48.3 us
+rep8 tx(3 hybrid)=461.2 us  mldsa65.Verify=28.7 us  ecdsaP256.Verify=59.4 us unpack=46.7 us
+rep9 tx(3 hybrid)=447.9 us  mldsa65.Verify=29.0 us  ecdsaP256.Verify=67.1 us unpack=47.2 us
+rep10 tx(3 hybrid)=476.6 us  mldsa65.Verify=30.9 us  ecdsaP256.Verify=60.3 us unpack=47.1 us
+rep11 tx(3 hybrid)=447.1 us  mldsa65.Verify=28.8 us  ecdsaP256.Verify=59.4 us unpack=47.1 us
+rep12 tx(3 hybrid)=462.7 us  mldsa65.Verify=28.7 us  ecdsaP256.Verify=60.8 us unpack=52.2 us
+rep13 tx(3 hybrid)=446.6 us  mldsa65.Verify=28.9 us  ecdsaP256.Verify=59.5 us unpack=48.6 us
+rep14 tx(3 hybrid)=460.3 us  mldsa65.Verify=28.6 us  ecdsaP256.Verify=60.3 us unpack=48.4 us
+rep15 tx(3 hybrid)=478.3 us  mldsa65.Verify=30.4 us  ecdsaP256.Verify=59.0 us unpack=47.3 us
+rep16 tx(3 hybrid)=456.6 us  mldsa65.Verify=29.2 us  ecdsaP256.Verify=59.5 us unpack=48.8 us
+rep17 tx(3 hybrid)=450.8 us  mldsa65.Verify=28.8 us  ecdsaP256.Verify=59.1 us unpack=51.7 us
+rep18 tx(3 hybrid)=460.2 us  mldsa65.Verify=29.3 us  ecdsaP256.Verify=59.9 us unpack=47.2 us
+rep19 tx(3 hybrid)=449.6 us  mldsa65.Verify=34.2 us  ecdsaP256.Verify=88.9 us unpack=54.6 us
+rep20 tx(3 hybrid)=490.3 us  mldsa65.Verify=34.0 us  ecdsaP256.Verify=89.4 us unpack=49.3 us
+rep21 tx(3 hybrid)=468.5 us  mldsa65.Verify=31.6 us  ecdsaP256.Verify=77.5 us unpack=58.3 us
+rep22 tx(3 hybrid)=498.5 us  mldsa65.Verify=32.3 us  ecdsaP256.Verify=63.9 us unpack=56.1 us
+rep23 tx(3 hybrid)=448.6 us  mldsa65.Verify=28.6 us  ecdsaP256.Verify=58.4 us unpack=46.8 us
+rep24 tx(3 hybrid)=443.8 us  mldsa65.Verify=28.8 us  ecdsaP256.Verify=59.0 us unpack=46.3 us
+rep25 tx(3 hybrid)=448.4 us  mldsa65.Verify=28.9 us  ecdsaP256.Verify=58.4 us unpack=46.4 us
+rep26 tx(3 hybrid)=450.9 us  mldsa65.Verify=28.8 us  ecdsaP256.Verify=61.2 us unpack=47.6 us
+rep27 tx(3 hybrid)=451.1 us  mldsa65.Verify=28.6 us  ecdsaP256.Verify=60.7 us unpack=46.7 us
+rep28 tx(3 hybrid)=458.2 us  mldsa65.Verify=29.7 us  ecdsaP256.Verify=59.7 us unpack=47.1 us
+rep29 tx(3 hybrid)=472.8 us  mldsa65.Verify=28.4 us  ecdsaP256.Verify=59.9 us unpack=46.2 us
