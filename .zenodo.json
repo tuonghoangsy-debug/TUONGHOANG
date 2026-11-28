@@ -1,0 +1,30 @@
+{
+  "title": "Supplementary scripts: crypto-agile post-quantum migration for Hyperledger Fabric",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Nguyễn, Bùi Cương",
+      "affiliation": "Academy of Cryptography Techniques, Vietnam"
+    },
+    {
+      "name": "Hoàng, Sỹ Tương",
+      "affiliation": "Academy of Cryptography Techniques, Vietnam",
+      "orcid": "0000-0002-3516-8351"
+    }
+  ],
+  "keywords": [
+    "post-quantum cryptography",
+    "crypto-agility",
+    "Hyperledger Fabric",
+    "ML-DSA",
+    "hybrid signatures"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21987458",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}

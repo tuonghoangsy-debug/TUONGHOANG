@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite them as below."
+title: "Supplementary scripts: crypto-agile post-quantum migration for Hyperledger Fabric"
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Bùi Cương"
+    affiliation: "Academy of Cryptography Techniques, Vietnam"
+  - family-names: "Hoàng"
+    given-names: "Sỹ Tương"
+    affiliation: "Academy of Cryptography Techniques, Vietnam"
+    orcid: "https://orcid.org/0000-0002-3516-8351"
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/tuonghoangsy-debug/TUONGHOANG"
+date-released: "2026-11-28"
