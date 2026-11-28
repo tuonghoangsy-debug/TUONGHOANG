@@ -1,0 +1,30 @@
+mode=ecdsa  Base64 record: sig 96 + pk 240 = 336 chars
+SignDocument event: "DocumentFullySigned" (968 B payload); reads=[PQCKEY_Org1MSP SDOC_w0_r0_1795873075038_123]; writes=1 keys
+component (bytes)                                      Create         Sign   Sign w/o event
+ChannelHeader                                             113          113              113
+creator SignatureHeader (x2 in tx)                       1938         1938             1938
+args (ChaincodeProposalPayload)                           174          450              450
+ProposalResponsePayload                                   850         2292             1217
+read/write set                                            416         1151             1151
+  of which written values                                 265          968              968
+chaincode event                                           365         1072                0
+endorsements (2 certs + sigs)                            2042         2043             2043
+ENVELOPE TOTAL                                           5228         6947             5872
+in-block size (+Data tag/len, +1 B tx filter)            5232         6951             5876
+occurrences of Base64 signature in Sign envelope: 3
+creator cert PEM bytes: 928  peer certs: 932 936
+mode=hybrid  Base64 record: sig 4412 + pk 2604 = 7016 chars
+SignDocument event: "DocumentFullySigned" (7650 B payload); reads=[PQCKEY_Org1MSP SDOC_w0_r0_1795873075181_123]; writes=1 keys
+component (bytes)                                      Create         Sign   Sign w/o event
+ChannelHeader                                             113          113              113
+creator SignatureHeader (x2 in tx)                       1938         1938             1938
+args (ChaincodeProposalPayload)                           174         7133             7133
+ProposalResponsePayload                                   850        15656             7899
+read/write set                                            416         7833             7833
+  of which written values                                 265         7650             7650
+chaincode event                                           365         7754                0
+endorsements (2 certs + sigs)                            2047         2046             2047
+ENVELOPE TOTAL                                           5233        27001            19244
+in-block size (+Data tag/len, +1 B tx filter)            5237        27006            19249
+occurrences of Base64 signature in Sign envelope: 3
+creator cert PEM bytes: 928  peer certs: 936 936

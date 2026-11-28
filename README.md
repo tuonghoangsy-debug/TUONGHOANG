@@ -7,6 +7,7 @@ Scripts supporting the manuscript *"A Crypto-Agile Architecture for Post-Quantum
 | Folder | Purpose |
 |---|---|
 | `kappa/` | Re-estimates the per-transaction block-size coefficients (α₀, κ_c, κ_s) from the block-level data of the public reproducibility package of Ouadrassi et al. (Zenodo, doi:10.5281/zenodo.21987458). |
+| `txdecode/` | Reconstructs one CreateDocument and one SignDocument transaction of each configuration by running the published chaincode of the Zenodo package on `shimtest.MockStub` and assembling Fabric 2.5 envelopes with `fabric-protos-go`; prints a byte breakdown. |
 | `hsvm_bench/` | Microbenchmark of the HSVM verification core (formula (9)): one hybrid client signature (0x0101) + two hybrid endorsement signatures (ECDSA P-256 + ML-DSA-65, FIPS 204). |
 
 The block-size data are **not** redistributed here; download them from the Zenodo record above.
@@ -33,6 +34,23 @@ REPS=50 go run .         # custom number of repetitions
 ```
 
 The benchmark runs single-threaded (`GOMAXPROCS=1`). Report the exact CPU model, power plan and Turbo Boost state together with the results.
+
+## txdecode
+
+Requirements: Go ≥ 1.22.
+
+```
+cd txdecode
+./prepare.sh <zenodo>/reproducibility/fabric/chaincode/document_pqc/document_pqc.go
+go run . -mode ecdsa
+go run . -mode hybrid
+```
+
+`prepare.sh` copies the published chaincode, renames its `main` and drops `SignDocumentVerified` (which does not compile in the published source and is not called by the SignDocument workloads).
+
+## Results
+
+`results/` holds the raw outputs of the runs reported in the manuscript.
 
 ## License
 
